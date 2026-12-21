@@ -13,7 +13,7 @@
   "dependencies": {
     "@hocuspocus/extension-database": "^4.8.0",
     "@hocuspocus/server": "^4.8.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "yjs": "^13.6.33"
   },
   "devDependencies": {
