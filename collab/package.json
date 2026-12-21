@@ -19,6 +19,6 @@
   "devDependencies": {
     "@hocuspocus/provider": "^4.8.0",
     "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
